@@ -1,4 +1,4 @@
-## **Getting Started with App Modernization Workshop**
+# Getting Started with Lab
  
 Welcome to your App Modernization workshop! We've prepared a ready-to-use environment for you to explore and learn about Azure services. Let's begin by getting familiar with it:
 
@@ -8,6 +8,12 @@ Welcome to your App Modernization workshop! We've prepared a ready-to-use enviro
 Your virtual machine and **Lab Guide** are both available directly in your web browser.
  
 ![](media/lab-01.png "Lab Environment")
+
+## **Utilizing the Zoom In/Out Feature**
+
+To adjust the zoom level of the environment page, click the **A↕ : 100%** icon next to the timer in the lab environment.
+
+![](./media/gs-zoom.png)
 
 ## **Virtual Machine & Lab Guide**
  
@@ -30,6 +36,12 @@ For convenience, you can open the lab guide in a separate window by selecting th
 You can start, stop, or restart your virtual machine at any time from the **Resources** tab.
  
 ![](./media/gs-resources.png)
+
+## **Lab Validation**
+
+After completing a task, click the **Validate** button in the validation section of the lab guide. If you receive a success message, you can proceed to the next task. If not, carefully read the error message and retry the step, following the instructions in the lab guide.
+
+![](./media/gs-validation.png)
 
 ## **Lab Duration Extension**
 
@@ -63,10 +75,6 @@ You can start, stop, or restart your virtual machine at any time from the **Reso
  
         ![](media/gs-password.png "Enter Password")
 
-1. If the **Action Required** pop-up appears, click **Ask Later**.
-
-    ![](media/gs-action-required.png)       
- 
 1. If prompted to stay signed in, click **No**.
 
     ![](media/gs-stay-signed-in.png "Stay signed in")
@@ -79,4 +87,12 @@ You can start, stop, or restart your virtual machine at any time from the **Reso
 
    ![](./media/lab-05.png)
 
-You're all set to begin the workshop. If you run into any issues along the way, contact us at cloudlabs-support@spektrasystems.com.
+## **Support Contact**
+
+The CloudLabs support team is available 24/7, 365 days a year, via email and live chat. We offer dedicated support channels for both learners and instructors.
+
+Learner Support Contacts:
+- Email Support: cloudlabs-support@spektrasystems.com
+- Live Chat Support: https://cloudlabs.ai/labs-support
+
+### You're all set to begin the workshop. Enjoy your lab!
