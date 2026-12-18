@@ -6,7 +6,7 @@ Below is a high-level architecture diagram of the solution you implement in this
 
 > **Note:** The solution provided is only one of many possible, viable approaches.
 
-The solution begins with setting up Azure Catalyst (formerly Azure Migrate) as the central assessment and migration hub for Parts Unlimited's e-commerce website. Using the App Service Migration Assistant tool, Parts Unlimited confirms that their website is fully compatible with Azure App Service. As a next step, they use the App Service Migration Assistant to provision an Azure App Service plan and deploy their application to Azure. Following the success of moving the web application, Parts Unlimited uses a Data Migration Assistant (DMA) assessment to determine that they can migrate to a fully managed SQL Database service in Azure. The assessment reveals no compatibility issues or unsupported features that would prevent them from using Azure SQL Database.
+The solution begins with setting up Azure Catalyst (formerly Azure Migrate) as the central assessment and migration hub for Parts Unlimited's e-commerce website. Parts Unlimited reviews their website and confirms that it is compatible with Azure App Service. As a next step, they create an Azure App Service web app and deploy their application package to it. Following the success of moving the web application, Parts Unlimited uses Azure Database Migration Service to move both the schema and the data of their database to a fully managed Azure SQL Database.
 
 Next, Parts Unlimited sets up a private GitHub repository and pushes their codebase to GitHub. They add a deployment slot to provide a staging environment where new functionality can be tested before it is released to production. For CI/CD, they use GitHub Actions and workflows.
 
