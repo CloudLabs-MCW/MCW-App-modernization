@@ -1,4 +1,4 @@
-## **Getting Started with APP MODERNIZATION Workshop**
+## **Getting Started with App Modernization Workshop**
  
 Welcome to your App Modernization workshop! We've prepared a ready-to-use environment for you to explore and learn about Azure services. Let's begin by getting familiar with it:
 
@@ -47,11 +47,11 @@ You can start, stop, or restart your virtual machine at any time from the **Reso
  
 ## **Let's Get Started with Azure Portal**
  
-1. On your virtual machine, open the Microsoft Edge, and navigate to `https://portal.azure.com/`
+1. On your virtual machine, open Microsoft Edge and go to `https://portal.azure.com/`
 
     ![](media/GS1.png "Open Azure portal")    
 
-1. You'll see the **Sign into Microsoft Azure** tab. Here, enter your credentials:
+1. You'll see the **Sign in to Microsoft Azure** tab. Here, enter your credentials:
  
    - **Email/Username:** <inject key="AzureAdUserEmail"></inject>
  
@@ -59,7 +59,7 @@ You can start, stop, or restart your virtual machine at any time from the **Reso
  
 1. Next, provide your password:
  
-   - **Temporary Access Password:** <inject key="AzureAdUserPassword"></inject>
+   - **Temporary Access Pass:** <inject key="AzureAdUserPassword"></inject>
  
         ![](media/gs-password.png "Enter Password")
 
