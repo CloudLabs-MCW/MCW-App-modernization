@@ -1,54 +1,56 @@
-[ {
-  "Name": "App Modernization",
-  "Language": "English",
-  "Files": [
-        {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/Getting-started-V2.md",
-      "Order": 1
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/solution.md",
-      "Order": 2
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/1.md",
-      "Order": 3
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/2.md",
-      "Order": 4
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/3.md",
-      "Order": 5
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/4.md",
-      "Order": 6
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/5.md",
-      "Order": 7
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/6.md",
-      "Order": 8
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/7.md",
-      "Order": 9
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/8.md",
-      "Order": 10
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/9.md",
-      "Order": 11
-    },
-    {
-      "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guided-labs/Hands-on%20lab/lab-completed.md",
-      "Order": 12
-    }
-  ]
-} ]
+[
+  {
+    "Name": "App Modernization",
+    "Language": "English",
+    "Files": [
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/Getting-started-V2.md",
+        "Order": 1
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/solution.md",
+        "Order": 2
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/1.md",
+        "Order": 3
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/2.md",
+        "Order": 4
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/3.md",
+        "Order": 5
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/4.md",
+        "Order": 6
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/5.md",
+        "Order": 7
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/6.md",
+        "Order": 8
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/7.md",
+        "Order": 9
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/8.md",
+        "Order": 10
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/9.md",
+        "Order": 11
+      },
+      {
+        "RawFilePath": "https://raw.githubusercontent.com/CloudLabs-MCW/MCW-App-modernization/guidedlab-ignite-update/Hands-on%20lab/lab-completed.md",
+        "Order": 12
+      }
+    ]
+  }
+]
