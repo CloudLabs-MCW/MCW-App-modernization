@@ -21,43 +21,59 @@ To review the resources and credentials provisioned for you, navigate to the **E
  
 ## **Utilizing the Split Window Feature**
  
-For convenience, you can open the lab guide in a separate window by selecting the **Split Window** icon in the bottom-right corner.
+For convenience, you can open the lab guide in a separate window by selecting the **Split Window** button in the top-right corner.
 
-![](./media/lab-03.png)
+![](./media/gs-split.png)
  
 ## **Managing Your Virtual Machine**
  
 You can start, stop, or restart your virtual machine at any time from the **Resources** tab.
  
-![](./media/lab-04.png)
+![](./media/gs-resources.png)
+
+## **Lab Duration Extension**
+
+1. To extend the duration of the lab, click the **Hourglass** icon in the top-right corner of the lab environment.
+
+    ![](./media/gs-extend-1.png)
+
+    >**Note:** The **Hourglass** icon appears when 10 minutes are remaining in the lab.
+
+1. Click **OK** to extend your lab duration.
+
+    ![](./media/gs-extend-2.png)
+
+1. If you have not extended the duration before the lab is about to end, a pop-up appears with the option to extend. Click **OK** to proceed.
  
 ## **Let's Get Started with Azure Portal**
  
 1. On your virtual machine, open the Microsoft Edge, and navigate to `https://portal.azure.com/`
 
-    ![](media/GS1.png "Enter Password")    
+    ![](media/GS1.png "Open Azure portal")    
 
 1. You'll see the **Sign into Microsoft Azure** tab. Here, enter your credentials:
  
    - **Email/Username:** <inject key="AzureAdUserEmail"></inject>
  
-        ![](media/GS2.png "Enter Email")
+        ![](media/gs-username.png "Enter Email")
  
 1. Next, provide your password:
  
    - **Temporary Access Password:** <inject key="AzureAdUserPassword"></inject>
  
-        ![](media/GS3.png "Enter Password")
+        ![](media/gs-password.png "Enter Password")
 
 1. If the **Action Required** pop-up appears, click **Ask Later**.
 
-    ![](media/action.png)       
+    ![](media/gs-action-required.png)       
  
 1. If prompted to stay signed in, click **No**.
 
-    ![](media/GS9.png "Enter Password")
+    ![](media/gs-stay-signed-in.png "Stay signed in")
  
-1. If a **Welcome to Microsoft Azure** pop-up window appears, click **Maybe Later** to skip the tour.
+1. If a **Welcome to Microsoft Azure** pop-up window appears, click **Cancel** to skip the tour.
+
+    ![](media/gs-cancel-tour.png)
     
 1. Now, click on **Next** from the lower right corner to move to the next page.
 
